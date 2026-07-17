@@ -1,2 +1,1 @@
-# chuchentools-comfyui
-自定义节点函数运算
+git clone https://github.com/goohai/Goohaitools-comfyui.git
